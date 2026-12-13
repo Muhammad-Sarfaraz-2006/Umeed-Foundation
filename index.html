@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umeed Foundation | Supporting Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Umeed<span>Foundation</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#apply" class="nav-btn">Apply for Help</a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">A BETTER FUTURE STARTS WITH EDUCATION</p>
+
+            <h1>Every Student Deserves a <span>Chance.</span></h1>
+
+            <p>
+                Umeed Foundation connects deserving students in Karachi
+                with people who want to support their education.
+                Together, we can make a difference.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#apply" class="primary-btn">Apply for Help</a>
+                <a href="#students" class="secondary-btn">Support a Student</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="section-heading">
+            <p>ABOUT US</p>
+            <h2>Our Mission Is To Support Education</h2>
+        </div>
+
+        <p class="about-text">
+            Umeed Foundation is a student support initiative
+            based in Karachi. Our mission is to connect students
+            facing financial difficulties with generous donors
+            who want to help them continue their education.
+        </p>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how section" id="how-it-works">
+        <div class="section-heading">
+            <p>HOW IT WORKS</p>
+            <h2>Simple Steps, Real Impact</h2>
+        </div>
+
+        <div class="steps">
+            <div class="step-card">
+                <h3>01. Apply</h3>
+                <p>Students submit their educational support requests.</p>
+            </div>
+
+            <div class="step-card">
+                <h3>02. Verify</h3>
+                <p>Our team reviews and verifies each application.</p>
+            </div>
+
+            <div class="step-card">
+                <h3>03. Support</h3>
+                <p>Donors help students through direct educational support.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Students Section -->
+    <section class="students section" id="students">
+
+        <div class="section-heading">
+            <p>MAKE A DIFFERENCE</p>
+            <h2>Students Who Need Your Support</h2>
+        </div>
+
+        <p>
+            Explore verified educational support requests
+and help students build a better future.
+        </p>
+
+
+        <!-- Search Student -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search by name, education or area...">
+        </div>
+
+        <!-- Education Filter -->
+        <div class="filter-box">
+
+            <select id="educationFilter">
+                <option value="all">All Students</option>
+                <option value="School Student">School Students</option>
+                <option value="College Student">College Students</option>
+                <option value="University Student">University Students</option>
+            </select>
+
+        </div>
+
+        <!-- Student Cards -->
+        <div class="student-container" id="studentContainer">
+        </div>
+
+
+
+        <!-- Student Details Modal -->
+
+        <div class="modal" id="studentModal" hidden>
+
+            <div class="modal-content">
+
+                <button class="close-modal" id="closeModal">
+                    &times;
+                </button>
+
+                <h2 id="modalName">Student Name</h2>
+
+                <p id="modalEducation"></p>
+
+                <p id="modalArea"></p>
+
+                <p id="modalNeed"></p>
+
+                <h3>About Student's Request</h3>
+
+                <p id="modalDescription"></p>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+   
+<!-- Apply for Help Section -->
+
+<section class="apply section" id="apply">
+
+    <div class="section-heading">
+        <p>NEED EDUCATIONAL SUPPORT?</p>
+        <h2>Apply for Educational Help</h2>
+    </div>
+
+    <p class="apply-text">
+        Fill out the form below and tell us about your
+        educational needs.
+    </p>
+
+    <form id="applicationForm" class="application-form">
+
+        <!-- Student Name -->
+        <div class="form-group">
+            <label for="studentName">Full Name</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <!-- Education -->
+        <div class="form-group">
+            <label for="studentEducation">Education Level</label>
+
+            <select id="studentEducation" required>
+                <option value="">Select Education</option>
+                <option value="School Student">School</option>
+                <option value="College Student">College</option>
+                <option value="University Student">University</option>
+            </select>
+        </div>
+
+        <!-- Area -->
+        <div class="form-group">
+            <label for="studentArea">Area in Karachi</label>
+
+            <input
+                type="text"
+                id="studentArea"
+                placeholder="e.g. Malir, Karachi"
+                required
+            >
+        </div>
+
+        <!-- Help Type -->
+        <div class="form-group">
+            <label for="studentNeed">Type of Help Required</label>
+
+            <select id="studentNeed" required>
+                <option value="">Select Your Need</option>
+                <option value="School Fee Support">School Fees</option>
+                <option value="University Fee Support">University Fees</option>
+                <option value="Books and Stationery">Books and Stationery</option>
+                <option value="Laptop for Education">Laptop</option>
+                <option value="Transport Support">Transport</option>
+                <option value="Other Educational Support">Other</option>
+            </select>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+            <label for="studentDescription">
+                Explain Your Educational Need
+            </label>
+
+            <textarea
+                id="studentDescription"
+                rows="5"
+                placeholder="Explain why you need educational support..."
+                required
+            ></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">
+            Submit Application
+        </button>
+
+        <!-- Success Message -->
+        <p id="formMessage" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+
+    <!-- Contact -->
+    <footer id="contact">
+        <h2>Umeed Foundation</h2>
+        <p>Every Student Deserves a Chance.</p>
+        <p>Supporting Students Across Karachi</p>
+        <p class="copyright">© 2026 Umeed Foundation. All rights reserved.</p>
+    </footer>
+
+   <script type="module" src="script.js"></script>
+</body>
+
+</html>
